@@ -1,0 +1,198 @@
+@charset "utf-8";
+
+/* ========================================
+   Utility / Typography
+======================================== */
+.u-fw-normal { font-weight: 400 !important; }
+.u-fw-medium { font-weight: 500 !important; }
+.u-fw-semibold { font-weight: 600 !important; }
+.u-fw-bold { font-weight: 700 !important; }
+.u-text-left { text-align: left !important; }
+.u-text-center { text-align: center !important; }
+.u-text-right { text-align: right !important; }
+
+.u-fz-10 { font-size: 1rem !important; }
+.u-fz-11 { font-size: 1.1rem !important; }
+.u-fz-12 { font-size: 1.2rem !important; }
+.u-fz-13 { font-size: 1.3rem !important; }
+.u-fz-14 { font-size: 1.4rem !important; }
+.u-fz-15 { font-size: 1.5rem !important; }
+.u-fz-16 { font-size: 1.6rem !important; }
+.u-fz-17 { font-size: 1.7rem !important; }
+.u-fz-18 { font-size: 1.8rem !important; }
+.u-fz-19 { font-size: 1.9rem !important; }
+.u-fz-20 { font-size: 2rem !important; }
+.u-fz-21 { font-size: 2.1rem !important; }
+.u-fz-22 { font-size: 2.2rem !important; }
+.u-fz-23 { font-size: 2.3rem !important; }
+.u-fz-24 { font-size: 2.4rem !important; }
+.u-fz-25 { font-size: 2.5rem !important; }
+.u-fz-26 { font-size: 2.6rem !important; }
+.u-fz-27 { font-size: 2.7rem !important; }
+.u-fz-28 { font-size: 2.8rem !important; }
+.u-fz-29 { font-size: 2.9rem !important; }
+.u-fz-30 { font-size: 3rem !important; }
+.u-fz-31 { font-size: 3.1rem !important; }
+.u-fz-32 { font-size: 3.2rem !important; }
+.u-fz-33 { font-size: 3.3rem !important; }
+.u-fz-34 { font-size: 3.4rem !important; }
+.u-fz-35 { font-size: 3.5rem !important; }
+.u-fz-36 { font-size: 3.6rem !important; }
+.u-fz-37 { font-size: 3.7rem !important; }
+.u-fz-38 { font-size: 3.8rem !important; }
+.u-fz-39 { font-size: 3.9rem !important; }
+.u-fz-40 { font-size: 4rem !important; }
+.u-fz-41 { font-size: 4.1rem !important; }
+.u-fz-42 { font-size: 4.2rem !important; }
+.u-fz-43 { font-size: 4.3rem !important; }
+.u-fz-44 { font-size: 4.4rem !important; }
+.u-fz-45 { font-size: 4.5rem !important; }
+.u-fz-46 { font-size: 4.6rem !important; }
+.u-fz-47 { font-size: 4.7rem !important; }
+.u-fz-48 { font-size: 4.8rem !important; }
+.u-fz-49 { font-size: 4.9rem !important; }
+.u-fz-50 { font-size: 5rem !important; }
+.u-fz-51 { font-size: 5.1rem !important; }
+.u-fz-52 { font-size: 5.2rem !important; }
+.u-fz-53 { font-size: 5.3rem !important; }
+.u-fz-54 { font-size: 5.4rem !important; }
+.u-fz-55 { font-size: 5.5rem !important; }
+.u-fz-56 { font-size: 5.6rem !important; }
+.u-fz-57 { font-size: 5.7rem !important; }
+.u-fz-58 { font-size: 5.8rem !important; }
+.u-fz-59 { font-size: 5.9rem !important; }
+.u-fz-60 { font-size: 6rem !important; }
+.u-fz-61 { font-size: 6.1rem !important; }
+.u-fz-62 { font-size: 6.2rem !important; }
+.u-fz-63 { font-size: 6.3rem !important; }
+.u-fz-64 { font-size: 6.4rem !important; }
+.u-fz-65 { font-size: 6.5rem !important; }
+.u-fz-66 { font-size: 6.6rem !important; }
+.u-fz-67 { font-size: 6.7rem !important; }
+.u-fz-68 { font-size: 6.8rem !important; }
+.u-fz-69 { font-size: 6.9rem !important; }
+.u-fz-70 { font-size: 7rem !important; }
+.u-fz-71 { font-size: 7.1rem !important; }
+.u-fz-72 { font-size: 7.2rem !important; }
+.u-fz-73 { font-size: 7.3rem !important; }
+.u-fz-74 { font-size: 7.4rem !important; }
+.u-fz-75 { font-size: 7.5rem !important; }
+.u-fz-76 { font-size: 7.6rem !important; }
+.u-fz-77 { font-size: 7.7rem !important; }
+.u-fz-78 { font-size: 7.8rem !important; }
+.u-fz-79 { font-size: 7.9rem !important; }
+.u-fz-80 { font-size: 8rem !important; }
+.u-fz-81 { font-size: 8.1rem !important; }
+.u-fz-82 { font-size: 8.2rem !important; }
+.u-fz-83 { font-size: 8.3rem !important; }
+.u-fz-84 { font-size: 8.4rem !important; }
+.u-fz-85 { font-size: 8.5rem !important; }
+.u-fz-86 { font-size: 8.6rem !important; }
+.u-fz-87 { font-size: 8.7rem !important; }
+.u-fz-88 { font-size: 8.8rem !important; }
+.u-fz-89 { font-size: 8.9rem !important; }
+.u-fz-90 { font-size: 9rem !important; }
+.u-fz-91 { font-size: 9.1rem !important; }
+.u-fz-92 { font-size: 9.2rem !important; }
+.u-fz-93 { font-size: 9.3rem !important; }
+.u-fz-94 { font-size: 9.4rem !important; }
+.u-fz-95 { font-size: 9.5rem !important; }
+.u-fz-96 { font-size: 9.6rem !important; }
+.u-fz-97 { font-size: 9.7rem !important; }
+.u-fz-98 { font-size: 9.8rem !important; }
+.u-fz-99 { font-size: 9.9rem !important; }
+.u-fz-100 { font-size: 10rem !important; }
+
+@media screen and (max-width: 768px) {
+  .u-fz-10-sp { font-size: 1rem !important; }
+  .u-fz-11-sp { font-size: 1.1rem !important; }
+  .u-fz-12-sp { font-size: 1.2rem !important; }
+  .u-fz-13-sp { font-size: 1.3rem !important; }
+  .u-fz-14-sp { font-size: 1.4rem !important; }
+  .u-fz-15-sp { font-size: 1.5rem !important; }
+  .u-fz-16-sp { font-size: 1.6rem !important; }
+  .u-fz-17-sp { font-size: 1.7rem !important; }
+  .u-fz-18-sp { font-size: 1.8rem !important; }
+  .u-fz-19-sp { font-size: 1.9rem !important; }
+  .u-fz-20-sp { font-size: 2rem !important; }
+  .u-fz-21-sp { font-size: 2.1rem !important; }
+  .u-fz-22-sp { font-size: 2.2rem !important; }
+  .u-fz-23-sp { font-size: 2.3rem !important; }
+  .u-fz-24-sp { font-size: 2.4rem !important; }
+  .u-fz-25-sp { font-size: 2.5rem !important; }
+  .u-fz-26-sp { font-size: 2.6rem !important; }
+  .u-fz-27-sp { font-size: 2.7rem !important; }
+  .u-fz-28-sp { font-size: 2.8rem !important; }
+  .u-fz-29-sp { font-size: 2.9rem !important; }
+  .u-fz-30-sp { font-size: 3rem !important; }
+  .u-fz-31-sp { font-size: 3.1rem !important; }
+  .u-fz-32-sp { font-size: 3.2rem !important; }
+  .u-fz-33-sp { font-size: 3.3rem !important; }
+  .u-fz-34-sp { font-size: 3.4rem !important; }
+  .u-fz-35-sp { font-size: 3.5rem !important; }
+  .u-fz-36-sp { font-size: 3.6rem !important; }
+  .u-fz-37-sp { font-size: 3.7rem !important; }
+  .u-fz-38-sp { font-size: 3.8rem !important; }
+  .u-fz-39-sp { font-size: 3.9rem !important; }
+  .u-fz-40-sp { font-size: 4rem !important; }
+  .u-fz-41-sp { font-size: 4.1rem !important; }
+  .u-fz-42-sp { font-size: 4.2rem !important; }
+  .u-fz-43-sp { font-size: 4.3rem !important; }
+  .u-fz-44-sp { font-size: 4.4rem !important; }
+  .u-fz-45-sp { font-size: 4.5rem !important; }
+  .u-fz-46-sp { font-size: 4.6rem !important; }
+  .u-fz-47-sp { font-size: 4.7rem !important; }
+  .u-fz-48-sp { font-size: 4.8rem !important; }
+  .u-fz-49-sp { font-size: 4.9rem !important; }
+  .u-fz-50-sp { font-size: 5rem !important; }
+  .u-fz-51-sp { font-size: 5.1rem !important; }
+  .u-fz-52-sp { font-size: 5.2rem !important; }
+  .u-fz-53-sp { font-size: 5.3rem !important; }
+  .u-fz-54-sp { font-size: 5.4rem !important; }
+  .u-fz-55-sp { font-size: 5.5rem !important; }
+  .u-fz-56-sp { font-size: 5.6rem !important; }
+  .u-fz-57-sp { font-size: 5.7rem !important; }
+  .u-fz-58-sp { font-size: 5.8rem !important; }
+  .u-fz-59-sp { font-size: 5.9rem !important; }
+  .u-fz-60-sp { font-size: 6rem !important; }
+  .u-fz-61-sp { font-size: 6.1rem !important; }
+  .u-fz-62-sp { font-size: 6.2rem !important; }
+  .u-fz-63-sp { font-size: 6.3rem !important; }
+  .u-fz-64-sp { font-size: 6.4rem !important; }
+  .u-fz-65-sp { font-size: 6.5rem !important; }
+  .u-fz-66-sp { font-size: 6.6rem !important; }
+  .u-fz-67-sp { font-size: 6.7rem !important; }
+  .u-fz-68-sp { font-size: 6.8rem !important; }
+  .u-fz-69-sp { font-size: 6.9rem !important; }
+  .u-fz-70-sp { font-size: 7rem !important; }
+  .u-fz-71-sp { font-size: 7.1rem !important; }
+  .u-fz-72-sp { font-size: 7.2rem !important; }
+  .u-fz-73-sp { font-size: 7.3rem !important; }
+  .u-fz-74-sp { font-size: 7.4rem !important; }
+  .u-fz-75-sp { font-size: 7.5rem !important; }
+  .u-fz-76-sp { font-size: 7.6rem !important; }
+  .u-fz-77-sp { font-size: 7.7rem !important; }
+  .u-fz-78-sp { font-size: 7.8rem !important; }
+  .u-fz-79-sp { font-size: 7.9rem !important; }
+  .u-fz-80-sp { font-size: 8rem !important; }
+  .u-fz-81-sp { font-size: 8.1rem !important; }
+  .u-fz-82-sp { font-size: 8.2rem !important; }
+  .u-fz-83-sp { font-size: 8.3rem !important; }
+  .u-fz-84-sp { font-size: 8.4rem !important; }
+  .u-fz-85-sp { font-size: 8.5rem !important; }
+  .u-fz-86-sp { font-size: 8.6rem !important; }
+  .u-fz-87-sp { font-size: 8.7rem !important; }
+  .u-fz-88-sp { font-size: 8.8rem !important; }
+  .u-fz-89-sp { font-size: 8.9rem !important; }
+  .u-fz-90-sp { font-size: 9rem !important; }
+  .u-fz-91-sp { font-size: 9.1rem !important; }
+  .u-fz-92-sp { font-size: 9.2rem !important; }
+  .u-fz-93-sp { font-size: 9.3rem !important; }
+  .u-fz-94-sp { font-size: 9.4rem !important; }
+  .u-fz-95-sp { font-size: 9.5rem !important; }
+  .u-fz-96-sp { font-size: 9.6rem !important; }
+  .u-fz-97-sp { font-size: 9.7rem !important; }
+  .u-fz-98-sp { font-size: 9.8rem !important; }
+  .u-fz-99-sp { font-size: 9.9rem !important; }
+  .u-fz-100-sp { font-size: 10rem !important; }
+}

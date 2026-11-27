@@ -1,0 +1,23 @@
+@charset "utf-8";
+/* The only common CSS entry point. Keep @import statements before selectors. */
+
+/* Foundation */
+@import url("./foundation/reset.css");
+@import url("./foundation/font.css");
+@import url("./foundation/margin-padding.css");
+@import url("./common.css");
+
+/* Shared layout */
+@import url("./layout/container.css");
+@import url("./layout/header.css");
+@import url("./layout/footer.css");
+
+/* Shared components */
+@import url("./component/heading.css");
+@import url("./component/banner.css");
+@import url("./component/card.css");
+@import url("./component/button.css");
+@import url("./component/accordion.css");
+
+/* Page styles */
+@import url("./style.css");

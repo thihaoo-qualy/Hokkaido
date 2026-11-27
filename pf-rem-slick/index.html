@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project Frame starter with shared header, footer and accordion components.">
+    <meta name="format-detection" content="telephone=no">
+    <title>Project Frame rem slick</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Shared and page styles are imported by import.css. -->
+    <link rel="stylesheet" href="./assets/slick/slick.css">
+    <link rel="stylesheet" href="./assets/slick/slick-theme.css">
+    <link rel="stylesheet" href="./assets/css/import.css">
+</head>
+<body>
+    <header id="site-header" class="l-site-header"></header>
+
+    <main>
+        <section class="p-home">
+            <p class="p-home-label">COMPONENT DEMO</p>
+            <h1 class="p-home-title">Accordion</h1>
+            <p class="p-home-lead">Click a question to open or close its answer.</p>
+
+            <div class="c-accordion js-accordion">
+                <div class="c-accordion-item">
+                    <h2 class="c-accordion-heading">
+                        <button class="c-accordion-trigger js-accordion-trigger" type="button" aria-expanded="false" aria-controls="home-accordion-1">
+                            <span>What is included in this starter?</span>
+                        </button>
+                    </h2>
+                    <div id="home-accordion-1" class="c-accordion-panel" hidden>
+                        <div class="c-accordion-panel-inner">
+                            <p>Responsive header, hamburger navigation, shared footer and accessible accordion components are ready to customize.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="c-accordion-item">
+                    <h2 class="c-accordion-heading">
+                        <button class="c-accordion-trigger js-accordion-trigger" type="button" aria-expanded="false" aria-controls="home-accordion-2">
+                            <span>Can multiple items stay open?</span>
+                        </button>
+                    </h2>
+                    <div id="home-accordion-2" class="c-accordion-panel" hidden>
+                        <div class="c-accordion-panel-inner">
+                            <p>Yes. Every accordion item opens and closes independently.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="p-home-subtitle">Slick + jQuery 4 check</h2>
+            <div class="p-home-slider js-slick-test">
+                <div><span>Slide 01</span></div>
+                <div><span>Slide 02</span></div>
+                <div><span>Slide 03</span></div>
+            </div>
+            
+            <h2 class="p-home-subtitle">WebP + PNG fallback</h2>
+            <picture class="p-home-image">
+                <source srcset="./assets/images/common/dummy_img_one.webp" type="image/webp">
+                <img src="./assets/images/common/dummy_img_one.png"
+                     alt="桜と湖越しに見える富士山の画像" loading="lazy" decoding="async">
+            </picture>
+        </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script src="./assets/js/jquery-4.0.0.min.js"></script>
+    <script src="./assets/js/jquery-4-slick-compat.js"></script>
+    <script src="./assets/js/jquery.matchHeight.js"></script>
+    <script src="./assets/slick/slick.min.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script src="./assets/js/load.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "pf-px-slick",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static project frame with image conversion tooling",
+  "scripts": {
+    "images:webp": "node scripts/convert-webp.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.5"
+  }
+}

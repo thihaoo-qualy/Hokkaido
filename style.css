@@ -1,0 +1,228 @@
+ body {
+   background-color: #ffffff;
+ }
+
+ /* Home Section */
+ .home-container {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 100%px;
+   max-width: 1920px;
+   aspect-ratio: 1 / 0.5;
+   margin: auto;
+   background-color: #EFF8E3;
+   position: relative;
+ }
+
+ /* nav bar links */
+ .navbar-content {
+   display: flex;
+   width: 90%;
+   justify-content: space-between;
+   align-items: center;
+   padding: 20px;
+   background-color: white;
+   border-radius: 12px;
+   position: absolute;
+   top: 20px;
+
+ }
+
+ .logoTitle {
+   display: flex;
+   align-items: center;
+ }
+
+ .logoImg {
+   width: 40px;
+   height: 40px;
+   margin-right: 10px;
+ }
+
+ .logoTitle h1 {
+   margin: 0;
+   font-size: 24px;
+   color: #ffffff;
+ }
+
+ .nav-links {
+   display: flex;
+   align-items: center;
+   gap: 20px;
+ }
+
+ .nav-links a {
+   color: black;
+   text-decoration: none;
+ }
+
+ .arrow-icon {
+   position: absolute;
+   right: 20px;
+   /* Controls spacing from the right edge */
+   width: 16px;
+   /* Adjust to fit your image size */
+   height: auto;
+ }
+
+ .background-images {
+   display: inline-grid;
+   grid-template-columns: 1fr 1fr;
+   position: relative;
+   width: 1090px;
+ }
+
+ .big-text {
+   position: absolute;
+   top: 33%;
+   left: 15%;
+   font-size: 78px;
+   transform: translate(-50%, -50%);
+   text-align: center;
+ }
+
+ .big-text span {
+   color: #03561E;
+ }
+
+ .big-text p {
+   font-size: 69px;
+ }
+
+ #smallBg-text {
+   position: absolute;
+   top: 48%;
+   left: 15%;
+   transform: translate(-50%, -50%);
+   text-align: center;
+   color: black;
+ }
+
+ .homepage-text-button {
+   position: relative;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 390px;
+   padding: 15px 40px;
+   /* Top/bottom padding, plus extra left/right padding so text never touches the arrow */
+   cursor: pointer;
+   border-radius: 12px;
+   background-color: #90C31E;
+   border: none;
+   margin: 30px;
+   color: white;
+   font-size: 18px;
+ }
+
+ .float-banner {
+   position: absolute;
+   bottom: -165px;
+   /* Adjust the position as needed */
+   /* left: 0; */
+   width: 80%;
+   border-radius: 20px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   background-color: white;
+   z-index: 1;
+   /* Ensure it appears above other content */
+   height: 300px;
+
+   display: grid;
+   grid-template-columns: 1fr 2fr 1fr;
+   gap: 20px;
+ }
+
+
+
+ .news-section {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   /* Center vertically */
+   align-items: center;
+   /* Center horizontally */
+   text-align: center;
+ }
+
+ .news-section h1 {
+   color: #307C4F;
+ }
+
+ .news-section h2 {
+   color: #307C4F;
+ }
+
+ .news-section h1,
+ .news-section h2 {
+   margin: 0;
+   line-height: 1.2;
+ }
+
+
+
+
+ /* About Us Section */
+ .about-section {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top: 120px;
+ }
+
+ .about-container {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   width: 100%;
+   max-width: 1920px;
+   aspect-ratio: 1 / 0.5;
+   margin: auto;
+   background-color: #bc8787;
+ }
+
+ .about-text {
+   text-align: center;
+   margin-top: 20px;
+ }
+
+ .about-en h1 {
+   margin-top: 0;
+   color: green;
+ }
+
+ .about-image {
+   margin-top: 60px;
+ }
+
+ .below-image-text {
+   text-align: center;
+   margin-bottom: 40px;
+ }
+
+ .image-container {
+   display: flex;
+   justify-content: center;
+   width: 100%;
+   max-width: 1090px;
+   aspect-ratio: 1 / 0.5;
+   margin: auto;
+ }
+
+ .belowImg-button {
+   position: relative;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 390px;
+   padding: 15px 40px;
+   /* Top/bottom padding, plus extra left/right padding so text never touches the arrow */
+   cursor: pointer;
+   border-radius: 12px;
+   background-color: #03561E;
+   margin: 30px;
+   color: white;
+   font-size: 18px;
+   border: none;
+ }

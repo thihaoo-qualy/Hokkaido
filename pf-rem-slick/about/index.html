@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="About page sample for the shared Project Frame components.">
+    <meta name="format-detection" content="telephone=no">
+    <title>About | Project Frame rem slick</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/import.css">
+</head>
+<body>
+    <header id="site-header" class="l-site-header"></header>
+
+    <main class="p-about">
+        <section class="p-about-hero">
+            <div class="l-container">
+                <p class="p-about-label">ABOUT US</p>
+                <h1 class="p-about-title">A simple page built for your next project.</h1>
+                <p class="p-about-lead">This nested page demonstrates FLOCSS naming, page-specific CSS, shared components, and CSS @import without a loader script.</p>
+            </div>
+        </section>
+
+        <section class="p-about-content">
+            <div class="l-container p-about-grid">
+                <div class="p-about-card">
+                    <p class="p-about-number">01</p>
+                    <h2 class="p-about-heading">Simple</h2>
+                    <p>Shared layout stays in common styles while page-specific rules stay in assets/css/style.css.</p>
+                </div>
+                <div class="p-about-card">
+                    <p class="p-about-number">02</p>
+                    <h2 class="p-about-heading">Reusable</h2>
+                    <p>The same header, footer, navigation, and accordion JavaScript works on every page.</p>
+                </div>
+                <div class="p-about-card">
+                    <p class="p-about-number">03</p>
+                    <h2 class="p-about-heading">Maintainable</h2>
+                    <p>FLOCSS prefixes make it easy to identify the responsibility of each CSS class.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="p-about-faq">
+            <div class="l-container">
+                <h2 class="p-about-faq-title">Shared accordion example</h2>
+                <div class="c-accordion js-accordion">
+                    <div class="c-accordion-item">
+                        <h3 class="c-accordion-heading">
+                            <button class="c-accordion-trigger js-accordion-trigger" type="button" aria-expanded="false" aria-controls="about-accordion-1">
+                                <span>Does this page use the same accordion code?</span>
+                            </button>
+                        </h3>
+                        <div id="about-accordion-1" class="c-accordion-panel" hidden>
+                            <div class="c-accordion-panel-inner">
+                                <p>Yes. Both pages use component/accordion.css and js/common.js.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script src="../assets/js/jquery-4.0.0.min.js"></script>
+    <script src="../assets/js/common.js"></script>
+    <script src="../assets/js/load.js"></script>
+</body>
+</html>

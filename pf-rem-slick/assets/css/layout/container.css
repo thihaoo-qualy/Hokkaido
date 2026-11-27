@@ -1,0 +1,13 @@
+/* Reusable content width. */
+.l-container {
+    width: calc(100% - 4rem);
+    max-width: 112rem;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+@media screen and (max-width: 768px) {
+    .l-container {
+        width: calc(100% - 3.2rem);
+    }
+}
