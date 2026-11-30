@@ -2,49 +2,49 @@
    background-color: #ffffff;
  }
 
- /* Home Section */
+ /* Home Page */
  .home-container {
    display: flex;
+   /* grid-template-rows: auto auto auto; */
    justify-content: center;
    align-items: center;
-   width: 100%px;
-   max-width: 1920px;
+   width: 100%;
    aspect-ratio: 1 / 0.5;
-   margin: auto;
    background-color: #EFF8E3;
+
    position: relative;
  }
 
- /* nav bar links */
- .navbar-content {
+ /* navbar start */
+ .navbar {
    display: flex;
-   width: 90%;
    justify-content: space-between;
    align-items: center;
-   padding: 20px;
+   width: 2080px;
+   padding: 10px 20px;
    background-color: white;
-   border-radius: 12px;
-   position: absolute;
+   border-radius: 14px;
    top: 20px;
-
+   position: absolute;
  }
 
- .logoTitle {
+ /* nav logo and title */
+ .logo-title {
    display: flex;
    align-items: center;
  }
 
- .logoImg {
-   width: 40px;
-   height: 40px;
+ .logo-image {
+   width: 77px;
+   height: 60px;
    margin-right: 10px;
  }
 
- .logoTitle h1 {
-   margin: 0;
-   font-size: 24px;
-   color: #ffffff;
+ .logo-title h1 {
+   font-weight: 400;
  }
+
+ /* nav logo and title end */
 
  .nav-links {
    display: flex;
@@ -57,43 +57,37 @@
    text-decoration: none;
  }
 
- .arrow-icon {
-   position: absolute;
-   right: 20px;
-   /* Controls spacing from the right edge */
-   width: 16px;
-   /* Adjust to fit your image size */
-   height: auto;
- }
-
  .background-images {
    display: inline-grid;
-   grid-template-columns: 1fr 1fr;
-   position: relative;
+   grid-template-columns: 50% 50%;
    width: 1090px;
+   /* limit the images taking spaces*/
+
+   position: relative;
+   /* for big text positioning*/
  }
 
- .big-text {
+ .big-heading {
    position: absolute;
-   top: 33%;
-   left: 15%;
-   font-size: 78px;
+   top: 40%;
+   left: 11%;
+   font-size: 70px;
    transform: translate(-50%, -50%);
-   text-align: center;
+   text-align: left;
  }
 
- .big-text span {
+ .big-heading span {
    color: #03561E;
  }
 
- .big-text p {
+ .big-heading p {
    font-size: 69px;
  }
 
- #smallBg-text {
+ #small-heading-text {
    position: absolute;
    top: 48%;
-   left: 15%;
+   left: 12%;
    transform: translate(-50%, -50%);
    text-align: center;
    color: black;
@@ -101,14 +95,14 @@
 
  .homepage-text-button {
    position: relative;
+   /* for arrow positioning */
    display: flex;
-   align-items: center;
    justify-content: center;
+   align-items: center;
    width: 390px;
    padding: 15px 40px;
-   /* Top/bottom padding, plus extra left/right padding so text never touches the arrow */
    cursor: pointer;
-   border-radius: 12px;
+   border-radius: 40px;
    background-color: #90C31E;
    border: none;
    margin: 30px;
@@ -116,80 +110,143 @@
    font-size: 18px;
  }
 
- .float-banner {
-   position: absolute;
-   bottom: -165px;
-   /* Adjust the position as needed */
-   /* left: 0; */
-   width: 80%;
-   border-radius: 20px;
-   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-   background-color: white;
-   z-index: 1;
-   /* Ensure it appears above other content */
-   height: 300px;
+ .homepage-text-button span {
+   text-align: left;
+ }
 
-   display: grid;
-   grid-template-columns: 1fr 2fr 1fr;
-   gap: 20px;
+ /* home green arrow and text  */
+ .homepage-text-button img {
+   position: absolute;
+   right: 20px;
+   width: 16px;
+   height: auto;
+   padding-right: 7px;
  }
 
 
+ /* float banner */
+ .float-banner {
+   position: absolute;
+   top: 88%;
+   width: 1090px;
+   border-radius: 20px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   background-color: white;
+
+   height: auto;
+   padding: 50px 30px;
+
+   display: grid;
+   grid-template-columns: 20% 60% 20%;
+   align-items: center;
+   justify-content: center;
+ }
 
  .news-section {
    display: flex;
    flex-direction: column;
    justify-content: center;
-   /* Center vertically */
    align-items: center;
-   /* Center horizontally */
-   text-align: center;
- }
-
- .news-section h1 {
-   color: #307C4F;
  }
 
  .news-section h2 {
    color: #307C4F;
  }
 
- .news-section h1,
- .news-section h2 {
+ .news-section h3 {
+   color: #307C4F;
+ }
+
+ .news-section h2,
+ .news-section h3 {
    margin: 0;
    line-height: 1.2;
  }
 
-
-
-
- /* About Us Section */
- .about-section {
+ .news-content-lists {
    display: flex;
    justify-content: center;
    align-items: center;
-   margin-top: 120px;
+   gap: 15px;
+   font-size: 14px;
  }
 
+ .news-content-lists button {
+   background-color: #03561E;
+   color: white;
+   border: none;
+   padding: 10px 20px;
+   border-radius: 8px;
+   cursor: pointer;
+   width: 100px;
+ }
+
+ .news-third-section {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 15px;
+   height: 100%;
+ }
+
+ .vertical-line {
+   border-left: 2px dotted #BEBEBE;
+   height: 100px;
+   flex-shrink: 0;
+ }
+
+ .news-third-section p {
+   margin: 0;
+   white-space: nowrap;
+ }
+
+ .arrow-icon {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   align-self: center;
+   width: 40px;
+   height: 40px;
+   padding: 0;
+   border: none;
+   border-radius: 50%;
+   background-color: #90C31E;
+   cursor: pointer;
+   flex-shrink: 0;
+   margin-right: 20px;
+ }
+
+ .arrow-icon img {
+   display: block;
+   width: 20px;
+   height: 20px;
+   object-fit: contain;
+ }
+
+
+ /* About Us Section */
  .about-container {
+   margin-top: 220px;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+ }
+
+ .about-section {
    display: flex;
    flex-direction: column;
    align-items: center;
-   width: 100%;
-   max-width: 1920px;
    aspect-ratio: 1 / 0.5;
-   margin: auto;
-   background-color: #bc8787;
- }
-
- .about-text {
-   text-align: center;
-   margin-top: 20px;
  }
 
  .about-en h1 {
    margin-top: 0;
    color: green;
+ }
+
+ .about-text {
+   text-align: center;
+   margin-top: 20px;
  }
 
  .about-image {
@@ -210,19 +267,7 @@
    margin: auto;
  }
 
- .belowImg-button {
-   position: relative;
-   display: flex;
-   align-items: center;
-   justify-content: center;
-   width: 390px;
-   padding: 15px 40px;
-   /* Top/bottom padding, plus extra left/right padding so text never touches the arrow */
-   cursor: pointer;
-   border-radius: 12px;
+ /* New color variation */
+ .button-green {
    background-color: #03561E;
-   margin: 30px;
-   color: white;
-   font-size: 18px;
-   border: none;
  }
