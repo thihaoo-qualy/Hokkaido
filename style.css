@@ -20,12 +20,16 @@
    display: flex;
    justify-content: space-between;
    align-items: center;
-   width: 2080px;
-   padding: 10px 20px;
+   max-width: 1740px;
+   width:100%;
+   margin:0 auto;
+
+   /* padding: 10px 20px; */
    background-color: white;
    border-radius: 14px;
    top: 20px;
-   position: absolute;
+
+   /* position: absolute; */
  }
 
  /* nav logo and title */
