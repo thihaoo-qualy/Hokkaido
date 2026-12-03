@@ -236,6 +236,11 @@
     }
 }
 
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
 /* about-us section */
 .common-container {
     max-width: 1400px;
@@ -445,7 +450,7 @@ h2 {
 }
 
 .abt-mm-main {
-    text-align: center;
+    /* text-align: center; */
     font-size: 32px;
 }
 
@@ -518,4 +523,274 @@ h2 {
         margin-top: 49px;
     }
 
+}
+
+
+
+/* question section */
+
+.question-section {
+    background-color: #FFFFFF;
+    margin-bottom: 60px;
+}
+
+.question-container {
+    margin: 0 auto;
+    padding: 1rem;
+    max-width: 1399px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.accordion .accordion-item {
+    /* border-bottom: 1px solid #e5e5e5; */
+    padding: 0 10px;
+    margin: 14px 0;
+}
+
+.accordion .accordion-item button[aria-expanded='true'] {
+    border-bottom: 1px solid #03b5d2;
+}
+
+.accordion button {
+    position: relative;
+    display: block;
+    text-align: left;
+    width: 100%;
+    padding: 1em 2em 1em 1em;
+    /* color: #7288a2; */
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 400;
+    border: none;
+    background: none;
+    outline: none;
+
+    border-radius: 1.2rem;
+    background: #F5F5F5;
+    /* background: green; */
+    height: 66px;
+}
+
+.accordion button:hover,
+.accordion button:focus {
+    cursor: pointer;
+    color: #03b5d2;
+}
+
+.accordion button:hover::after,
+.accordion button:focus::after {
+    cursor: pointer;
+    color: #03b5d2;
+    border: 1px solid #03b5d2;
+}
+
+.accordion button .accordion-title {
+    padding: 1em 1.5em 1em 0;
+}
+
+.accordion button .icon {
+    display: inline-block;
+    position: absolute;
+    /* top: 6px; */
+    top: 35%;
+    right: 10px;
+    width: 22px;
+    height: 22px;
+    border: 1px solid;
+    border-radius: 22px;
+
+    color: white;
+    background-color: #03561E;
+
+}
+
+.accordion button .icon::before {
+    display: block;
+    position: absolute;
+    content: '';
+    top: 9px;
+    left: 5px;
+    width: 10px;
+    height: 2px;
+
+    color: white;
+    background: currentColor;
+}
+
+.accordion button .icon::after {
+    display: block;
+    position: absolute;
+    content: '';
+    top: 5px;
+    left: 9px;
+    width: 2px;
+    height: 10px;
+    background: currentColor;
+}
+
+.accordion button[aria-expanded='true'] {
+    color: #03b5d2;
+}
+
+.accordion button[aria-expanded='true'] .icon::after {
+    width: 0;
+}
+
+/* .accordion button[aria-expanded='true']+.accordion-content {
+    opacity: 1;
+    max-height: 9em;
+    transition: all 200ms linear;
+    will-change: opacity, max-height;
+} */
+
+.accordion-item button[aria-expanded='true']~.accordion-content {
+    opacity: 1;
+    max-height: 9em;
+    transition: all 200ms linear;
+    will-change: opacity, max-height;
+}
+
+.accordion-item:has(button[aria-expanded='true']) .accordion-content {
+    opacity: 1;
+    max-height: 9em;
+    transition: all 200ms linear;
+}
+
+.accordion .accordion-content {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 200ms linear, max-height 200ms linear;
+    will-change: opacity, max-height;
+}
+
+.accordion .accordion-content p {
+    font-size: 1rem;
+    font-weight: 300;
+    margin: 2em 0;
+}
+
+.accord-search-button {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.search-icon {
+    display: inline-block;
+    flex-shrink: 1;
+}
+
+.pc-icon {
+    display: block;
+}
+
+.sp-icon {
+    display: none;
+}
+
+.q-button {
+    margin-top: 53px;
+}
+
+.up-arrow {
+    background-color: #03561E;
+    width: 60px;
+    height: 60px;
+    color: #FFFFFF;
+    margin-top: 80px;
+    position: relative;
+    left: 43%;
+    margin-right: 0;
+}
+
+.up-arrow::after {
+    content: "";
+    background-image: url("/images/up-arrow.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right;
+    width: 10px;
+    height: 14px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .pc-icon {
+        display: none;
+    }
+
+    .sp-icon {
+        display: block;
+    }
+
+    .accordion button .icon {
+        display: none;
+    }
+
+    .search-icon {
+        height: 60px;
+    }
+
+    .accordion button {
+        padding-right: 2.4em;
+        height: 60px;
+    }
+
+    .q-button {
+        margin-top: 30px;
+    }
+
+    .up-arrow {
+        width: 40px;
+        height: 40px;
+        margin-top: 40px;
+
+    }
+
+    .q-button {
+        margin-bottom: 0px;
+    }
+}
+
+/* footer section */
+
+.hakkido-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hakkido-footer .common-container{
+  padding: 0;
+}
+
+.copyright {
+    font-family: "Lato", sans-serif;
+    font-size: 14px;
+    background-color: #03561E;
+
+    display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;     /* Vertical center */
+
+    color: #FFFFFF;
+    width: 100%;
+    height: 200px;
+
+    text-wrap: nowrap;
+    margin: 0;
+}
+
+.copyright::before {
+    content: "\00A9";
+    margin-right: 0.25rem;
 }
