@@ -241,13 +241,12 @@ body {
     font-family: "Inter", sans-serif;
 }
 
+
 /* home section */
 
 .home-section {
     margin: 0 auto;
 }
-
-
 
 
 .bg-img-container {
@@ -333,6 +332,25 @@ body {
 
     left-img-heading {
         font-size: 30px;
+    }
+
+    /* .left-bg-image{
+        background-position: center;
+        background-size: cover;
+        padding-top: 149px;
+        overflow: hidden;
+    } */
+
+    .left-img-heading{
+        font-size: 30px;
+    }
+
+    .left-img-p{
+        font-size: 16px;
+    }
+
+    .home-button-link{
+        margin-top: 95px;
     }
 
 }
@@ -758,6 +776,7 @@ h2 {
 }
 
 .accordion .accordion-content {
+    margin-top: 5px;
     opacity: 0;
     max-height: 0;
     overflow: hidden;
