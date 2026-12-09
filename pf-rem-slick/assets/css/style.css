@@ -264,6 +264,7 @@ body {
 .logo-heading {
     display: flex;
     align-items: center;
+    gap: 20px;
 }
 
 .logo-heading h1 {
@@ -288,7 +289,7 @@ body {
     padding: 15px 23px 15px 60px;
     border-radius: 12px;
 
-    position:relative;
+    position: relative;
 }
 
 .nav-bar-contents a:last-of-type::before {
@@ -298,10 +299,10 @@ body {
     background-repeat: no-repeat;
     width: 27px;
     height: 20px;
-    position:absolute;
-        top: 50%;
+    position: absolute;
+    top: 50%;
     left: 20px;
-    transform: translateY(-50%);
+    transform: translateX(-50%);
 }
 
 .bg-img-container {
@@ -628,6 +629,7 @@ h2 {
     position: absolute;
     bottom: -14px;
     left: 50%;
+    transform: translateX(-50%);
 }
 
 .eighth-paragraph {
