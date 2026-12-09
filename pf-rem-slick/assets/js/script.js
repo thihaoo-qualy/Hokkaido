@@ -1,15 +1,41 @@
-const items = document.querySelectorAll('.accordion button');
+const acc = document.querySelectorAll(".accord-btn");
 
-function toggleAccordion() {
-  const itemToggle = this.getAttribute('aria-expanded');
+acc.forEach((item) => {
 
-  for (i = 0; i < items.length; i++) {
-    items[i].setAttribute('aria-expanded', 'false');
-  }
+    const button = item.querySelector(".accordion");
 
-  if (itemToggle == 'false') {
-    this.setAttribute('aria-expanded', 'true');
-  }
-}
+    button.addEventListener("click", function() {
 
-items.forEach((item) => item.addEventListener('click', toggleAccordion));
+        // Get the panel immediately after accord-btn
+        const panel = item.nextElementSibling;
+
+        // Check whether the selected panel is already open
+        const isExpanded = this.getAttribute("aria-expanded") === "true";
+
+        // Close all panels and reset their buttons
+        acc.forEach((otherItem) => {
+
+            const otherButton = otherItem.querySelector(".accordion");
+
+            otherButton.classList.remove("active");
+
+            otherButton.setAttribute("aria-expanded", "false");
+
+            otherItem.nextElementSibling.style.display = "none";
+
+        });
+
+        // Open the selected panel if it was previously closed
+        if (!isExpanded) {
+
+            this.classList.add("active");
+
+            this.setAttribute("aria-expanded", "true");
+
+            panel.style.display = "block";
+
+        }
+
+    });
+
+});
