@@ -238,7 +238,7 @@
 
 
 body {
-    font-family: "Inter", sans-serif;
+    font-family: "Noto Sans JP", sans-serif;
 }
 
 
@@ -302,7 +302,7 @@ body {
     position: absolute;
     top: 50%;
     left: 20px;
-    transform: translateX(-50%);
+    transform: translateY(-50%);
 }
 
 .bg-img-container {
@@ -373,6 +373,7 @@ body {
 
 .news {
     max-width: 1400px;
+    width: 100%;
 
     background-color: #FFFFFF;
     margin: 0 auto;
@@ -396,7 +397,6 @@ body {
 
 .news-heading p:nth-child(2) {
     color: #90C31E;
-    font-family: "Lato", sans-serif;
     font-size: 20;
 }
 
@@ -419,7 +419,6 @@ body {
 
 .news-date-contents p:first-child {
     color: #307C4F;
-    font-family: "Lato", sans-serif;
     font-size: 16px;
 }
 
@@ -439,7 +438,7 @@ body {
     content: "";
     position: absolute;
     top: 50%;
-    right: -50px;
+    right: -40px;
     height: 140px;
     border-right: 1.5px dashed #BEBEBE;
     transform: translateY(-50%);
@@ -447,6 +446,8 @@ body {
 
 .news-link {
     position: relative;
+    box-sizing: border-box;
+    padding-right: 4.2rem;
 }
 
 .news-link::after {
@@ -454,14 +455,39 @@ body {
     position: absolute;
     top: 50%;
     right: 0px;
-    width: 46px;
-    height: 46px;
+    width: 3.2rem;
+    height: 3.2rem;
     background: #03561E url("/images/right-arrow.png") center / 10px 14px no-repeat;
     border-radius: 50%;
     transform: translateY(-50%);
 }
 
-@media screen and (max-width: 1320px) {
+@media screen and (max-width:1400px) {
+    .news {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 450px) minmax(0, 1fr);
+    }
+
+    .news-date-contents {
+        gap: 10px;
+    }
+
+    .news-date::after {
+        right: -20px;
+    }
+
+}
+
+@media screen and (max-width:1100px) {
+    .news {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 300px) minmax(0, 1fr);
+    }
+
+    .news-date::after {
+        right: -5px;
+    }
+}
+
+@media screen and (max-width: 768px) {
     .home-section {
         background: linear-gradient(to bottom, #EFF8E3 80%, transparent 80%);
     }
@@ -1067,7 +1093,6 @@ h2 {
 }
 
 .copyright {
-    font-family: "Lato", sans-serif;
     font-size: 14px;
     background-color: #03561E;
 
