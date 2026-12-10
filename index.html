@@ -26,11 +26,48 @@
     <!-- Home section -->
     <section class="home-section">
         <div class="common-container">
-            <div class="nav-bar">
+            <div class="mobileNav">
+                <div class="mobile-nav">
+                    <a href="#" class="logo-heading">
+                        <div class="logo-img">
+                            <img src="./images/logo.png" alt="logoの画像">
+                        </div>
+                        <h1>北海道福祉介護事業協同組合</h1>
+                    </a>
 
+                    <div id="menuToggle">
+
+                        <div class="menu">
+                            <input type="checkbox" id="menuCheckbox">
+
+                            <div class="hamburger">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="menuLabels">
+                                <span class="menu-text">Menu</span>
+                                <span class="close-text">Close</span>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+                <!-- Navigation links -->
+                <ul class="menu-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#service">Service</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- <div class="nav-bar">
                 <a href="#" class="logo-heading">
                     <div class="logo-img">
-                        <img src="./images/logo.png" alt="">
+                        <img src="./images/logo.png" alt="logoの画像">
                     </div>
                     <h1>北海道福祉介護事業協同組合</h1>
                 </a>
@@ -43,23 +80,24 @@
                     <a href="#" class="down-arrow">よくある質問</a>
                     <a href="#">お問い合わせ</a>
                 </div>
-            </div>
+            </div> -->
 
             <div class="bg-img-container">
                 <!-- left-bg images -->
                 <div class="left-bg-image u-only-pc">
-                    <!-- <div class="left-p-container"> -->
+
                     <p class="left-img-heading">介護の<span>未来を創る</span></p>
                     <p class="left-img-p">テキストテキストテキストテキストテキストテキストテキストテキストテキストテキス</p>
 
                     <a href="" class="common-button home-button-link">お問い合わせはこちら</a>
-                    <!-- </div> -->
+
                 </div>
 
                 <!-- right bg images -->
                 <div class="right-bg-image u-only-pc">
                 </div>
-                <div class="right-bg-image u-only-mobile">
+                <div class="right-bg-people u-only-mobile">
+                    <img src="./images/right-background-people.png" alt="">
                 </div>
             </div>
 
@@ -99,7 +137,6 @@
             <div class="about-us">
                 <h2>組合について<span class="about-us-heading">About Us</span></h2>
 
-
                 <p class="about-us-paragraph">平成29年11月1日の「外国人の技能実習の適正な実施及び技能実習生の保護に関する法律」の施行にあわ<br class="first-p-br">せ、
 
                     外国人技能実習制度の対象職種に介護職種が追加されました。</p>
@@ -121,12 +158,12 @@
 
                 <!-- pc display -->
                 <div class="triangle-people u-only-pc">
-                    <img src="images/triangle-people.png" alt="triangle-people">
+                    <img src="images/triangle-people.png" alt="triangle-peopleの画像">
                 </div>
 
                 <!-- mobile display -->
                 <div class="triangle-people u-only-mobile">
-                    <img src="images/triangle-people-mobile.png" alt="triangle-people-mobile">
+                    <img src="images/triangle-people-mobile.png" alt="triangle-people-mobileの画像">
                 </div>
 
                 <a href="" class="common-button below-image-button-link">組合について詳しく見る</a>
@@ -155,99 +192,95 @@
 
     <!-- question section -->
     <section class="question-section">
-        <div class="question-container">
-            <h2 class="abt-mm-main">よくあるご質問<span class="abt-mm-heading">Question</span></h2>
+        <h2 class="abt-mm-main">よくあるご質問<span class="abt-mm-heading">Question</span></h2>
 
-            <div class="accord-btn">
+        <div class="accord-btn">
+            <div class="search-icon u-only-pc">
+                <img src="./images/search-icon.png" alt="search-iconの画像">
+            </div>
+            <div class="search-icon u-only-mobile">
+                <img src="./images/sp-search-icon.png" alt="sp-search-iconの画像">
+            </div>
+            <button class="accordion" aria-expanded="false">
+                <span class="accordion-title">
+                    採用にはどれくらい時間がかかりますか？
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+            </button>
+        </div>
+        <div class="panel">
+            <div class="panel-p">
                 <div class="search-icon u-only-pc">
-                    <img src="./images/search-icon.png" alt="">
+                    <img src="./images/pc-a-icon.png" alt="pc-a-iconの画像">
                 </div>
+
                 <div class="search-icon u-only-mobile">
-                    <img src="./images/sp-search-icon.png" alt="">
+                    <img src="./images/sp-a-icon.png" alt="sp-a-iconの画像">
                 </div>
-                <button class="accordion" aria-expanded="false">
-                    <span class="accordion-title">
-                        採用にはどれくらい時間がかかりますか？
-                    </span>
-                    <span class="icon" aria-hidden="true"></span>
-                </button>
+                <p>技能実習1号→2号だと計3年間、3号まで行く</p>
             </div>
-            <div class="panel">
-                <div class="panel-p">
-                    <div class="search-icon u-only-pc">
-                        <img src="./images/pc-a-icon.png" alt="">
-                    </div>
+        </div>
 
-                    <div class="search-icon u-only-mobile">
-                        <img src="./images/sp-a-icon.png" alt="">
-                    </div>
-                    <p>技能実習1号→2号だと計3年間、3号まで行く</p>
-                </div>
+        <div class="accord-btn">
+            <div class="search-icon u-only-pc">
+                <img src="./images/search-icon.png" alt="search-iconの画像">
             </div>
-
-            <div class="accord-btn">
+            <div class="search-icon u-only-mobile">
+                <img src="./images/sp-search-icon.png" alt="sp-search-iconの画像">
+            </div>
+            <button class="accordion" aria-expanded="false">
+                <span class="accordion-title">
+                    外国人は何人まで採用できますか？
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+            </button>
+        </div>
+        <div class="panel">
+            <div class="panel-p">
                 <div class="search-icon u-only-pc">
-                    <img src="./images/search-icon.png" alt="">
+                    <img src="./images/pc-a-icon.png" alt="pc-a-iconの画像">
                 </div>
+
                 <div class="search-icon u-only-mobile">
-                    <img src="./images/sp-search-icon.png" alt="">
+                    <img src="./images/sp-a-icon.png" alt="sp-a-iconの画像">
                 </div>
-                <button class="accordion" aria-expanded="false">
-                    <span class="accordion-title">
-                        外国人は何人まで採用できますか？
-                    </span>
-                    <span class="icon" aria-hidden="true"></span>
-                </button>
+                <p>技能実習1号→2号だと計3年間、3号まで行く</p>
             </div>
-            <div class="panel">
-                <div class="panel-p">
-                    <div class="search-icon u-only-pc">
-                        <img src="./images/pc-a-icon.png" alt="">
-                    </div>
+        </div>
 
-                    <div class="search-icon u-only-mobile">
-                        <img src="./images/sp-a-icon.png" alt="">
-                    </div>
-                    <p>技能実習1号→2号だと計3年間、3号まで行く</p>
-                </div>
+        <div class="accord-btn">
+            <div class="search-icon u-only-pc">
+                <img src="./images/search-icon.png" alt="search-iconの画像">
             </div>
-
-            <div class="accord-btn">
+            <div class="search-icon u-only-mobile">
+                <img src="./images/sp-search-icon.png" alt="sp-search-iconの画像">
+            </div>
+            <button class="accordion" aria-expanded="false">
+                <span class="accordion-title">
+                    実習生は何年間仕事をすることができますか
+                </span>
+                <span class="icon" aria-hidden="true"></span>
+            </button>
+        </div>
+        <div class="panel">
+            <div class="panel-p">
                 <div class="search-icon u-only-pc">
-                    <img src="./images/search-icon.png" alt="">
+                    <img src="./images/pc-a-icon.png" alt="pc-a-iconの画像">
                 </div>
+
                 <div class="search-icon u-only-mobile">
-                    <img src="./images/sp-search-icon.png" alt="">
+                    <img src="./images/sp-a-icon.png" alt="sp-a-iconの画像">
                 </div>
-                <button class="accordion" aria-expanded="false">
-                    <span class="accordion-title">
-                        実習生は何年間仕事をすることができますか
-                    </span>
-                    <span class="icon" aria-hidden="true"></span>
-                </button>
+                <p>技能実習1号→2号だと計3年間、3号まで行く</p>
             </div>
-            <div class="panel">
-                <div class="panel-p">
-                    <div class="search-icon u-only-pc">
-                        <img src="./images/pc-a-icon.png" alt="">
-                    </div>
-
-                    <div class="search-icon u-only-mobile">
-                        <img src="./images/sp-a-icon.png" alt="">
-                    </div>
-                    <p>技能実習1号→2号だと計3年間、3号まで行く</p>
-                </div>
-
-            </div>
-
-            <a href="" class="common-button below-image-button-link q-button">よくあるご質問まとめ</a>
-
-
-            <a href="#top" class="up-arrow common-button .below-image-button-link" aria-label="Back to top">
-            </a>
 
         </div>
 
+        <a href="" class="common-button below-image-button-link q-button">よくあるご質問まとめ</a>
+
+
+        <a href="#top" class="up-arrow common-button .below-image-button-link" aria-label="Back to top">
+        </a>
     </section>
 
 

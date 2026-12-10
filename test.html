@@ -1,37 +1,43 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <style>
-        /* Container for demonstration */
-        .container {
-            display: flex;
-            align-items: center;
-            height: 200px;
-            background-color: #f9f9f9;
-        }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 
-        /* Vertical dotted line */
-        .vertical-line {
-            height: 100%;
-            border-left: 2px dotted #333;
-            /* thickness, style, color */
-            height: 100%;
-            /* full height of container */
-            margin: 0;
-            /* spacing around line */
-        }
-    </style>
+    
+    <link rel="stylesheet" href="./test.css">
 </head>
-
 <body>
 
-    <div class="container">
-        <div>Left Content</div>
-        <div class="vertical-line"></div>
-        <div>Right Content</div>
+<nav class="navigation">
+    <div id="menuToggle">
+
+        <!-- Checkbox controls the menu -->
+        <input type="checkbox" id="menuCheckbox">
+
+        <!-- Hamburger icon -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- Menu / Close text -->
+        <div class="menu-label">
+            <span class="menu-text">Menu</span>
+            <span class="close-text">Close</span>
+        </div>
+
+        <!-- Navigation links -->
+        <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#service">Service</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
     </div>
-
+</nav>
 </body>
-
 </html>

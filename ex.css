@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+}
+
+#menuToggle {
+    position: fixed;
+    top: 40px;
+    left: 40px;
+    z-index: 1000;
+}
+
+#menuCheckbox {
+    position: absolute;
+    width: 35px;
+    height: 45px;
+    top: -7px;
+    left: -4px;
+    z-index: 20;
+    cursor: pointer;
+    opacity: 0;
+}
+
+#hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 35px;
+    z-index: 10;
+}
+
+#hamburger span {
+    width: 35px;
+    height: 5px;
+    background-color: green;
+    border-radius: 1px;
+    transition: transform 0.4s ease;
+    z-index: 10;
+}
+
+
+#menuLabels {
+    position: relative;
+    z-index: 10;
+}
+
+#menuLabels span {
+    transition: transform 0.4s ease;
+}
+
+.close-text {
+    display: none;
+}
+
+#menuCheckbox:checked~#menuLabels .menu-text {
+    display: none;
+}
+
+#menuCheckbox:checked~#menuLabels .close-text {
+    display: inline;
+}
+
+#menuCheckbox:checked~#hamburger span:first-child {
+    transform: rotate(45deg) translate(7px, 7px);
+}
+
+#menuCheckbox:checked~#hamburger span:nth-child(2) {
+    opacity: 0;
+}
+
+#menuCheckbox:checked~#hamburger span:last-child {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+#menu-links li {
+    padding: 10px 0px;
+}
+
+#menu-links a {
+    color: green;
+    text-decoration: none;
+}
+
+#menu-links {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: -40px 0 0 -40px;
+    padding: 100px 0 0 40px;
+    list-style: none;
+    transform: translateY(-100%);
+    background-color: aquamarine;
+    width: 345px;
+    height: 100vh;
+    z-index: 5;
+    transition: transform 0.4s ease;
+
+}
+
+#menuCheckbox:checked~#menu-links {
+    transform: translateY(0);
+}

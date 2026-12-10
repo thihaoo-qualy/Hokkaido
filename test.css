@@ -1,0 +1,108 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Hamburger container */
+#menuToggle {
+    position: fixed;
+    top: 40px;
+    left: 40px;
+    z-index: 1000;
+}
+
+/* Checkbox */
+#menuCheckbox {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35px;
+    height: 45px;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* Hamburger lines */
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 35px;
+}
+
+.hamburger span {
+    display: block;
+    width: 35px;
+    height: 3px;
+    background-color: #03561E;
+    border-radius: 3px;
+    transition: all 0.4s ease;
+}
+
+/* Menu and Close text */
+.menu-label {
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #03561E;
+    text-align: center;
+}
+
+.close-text {
+    display: none;
+}
+
+/* Change text */
+#menuCheckbox:checked ~ .menu-label .menu-text {
+    display: none;
+}
+
+#menuCheckbox:checked ~ .menu-label .close-text {
+    display: inline;
+}
+
+/* Hamburger animation */
+#menuCheckbox:checked ~ .hamburger span:first-child {
+    transform: rotate(45deg) translate(5px, 6px);
+}
+
+#menuCheckbox:checked ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+}
+
+#menuCheckbox:checked ~ .hamburger span:last-child {
+    transform: rotate(-45deg) translate(5px, -6px);
+}
+
+/* Navigation panel */
+#menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 100vh;
+    margin: -40px 0 0 -40px;
+    padding: 120px 40px 40px;
+    box-sizing: border-box;
+    background-color: #EFF8E3;
+    list-style: none;
+    transform: translateY(-100%);
+    transition: transform 0.4s ease;
+}
+
+#menu li {
+    padding: 15px 0;
+}
+
+#menu a {
+    text-decoration: none;
+    color: #03561E;
+    font-size: 20px;
+}
+
+/* Open navigation */
+#menuCheckbox:checked ~ #menu {
+    transform: translateY(0);
+}
