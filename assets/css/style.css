@@ -262,7 +262,7 @@ body {
     width: 100%;
     padding: 20px 20px;
     background-color: #FFFFFF;
-    /* margin: 0 auto; */
+    margin: 0 auto;
     border-radius: 15px;
 
     display: grid;
@@ -679,6 +679,10 @@ body {
 }
 
 @media screen and (max-width: 1050px) {
+    html {
+        scroll-padding-top: 70px;
+    }
+
     .logo-img {
         width: 40px;
         height: 30px;
@@ -690,6 +694,7 @@ body {
 
     .mobileNav {
         display: block;
+        min-height: 70px;
     }
 
     .mobile-nav {

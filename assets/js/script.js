@@ -39,3 +39,12 @@ acc.forEach((item) => {
     });
 
 });
+
+
+const menuCheckbox = document.getElementById("menuCheckbox");
+
+document.querySelectorAll(".menu-links a").forEach((link) => {
+    link.addEventListener("click", () => {
+        menuCheckbox.checked = false;
+    });
+});
