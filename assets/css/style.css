@@ -333,9 +333,7 @@ body {
 
 .left-bg-image {
     background-image: url("/images/left-background-map.png");
-    /* width: 100%; */
     width: 530px;
-    min-height: 480px;
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -508,8 +506,8 @@ body {
     background-color: #307C4F;
     border-radius: 50%;
 
-    width: 50px;
-    height: 50px;
+    width: 60px;
+    height: 60px;
 
     display: flex;
     flex-direction: column;
@@ -591,6 +589,13 @@ body {
     font-size: 24px;
 }
 
+.menu-links a span {
+    font-size: 14px;
+    display: block;
+    text-align: center;
+    color: #90C31E;
+}
+
 
 @media screen and (max-width:1400px) {
     .news {
@@ -649,9 +654,28 @@ body {
         grid-template-columns: 1fr;
         gap: 30px;
     }
+
+    .news-date::after {
+        text-align: center;
+        width: 100%;
+        top: 65%;
+        left: auto;
+        right: auto;
+        border-right: none;
+        border-bottom: 1.5px dashed #BEBEBE;
+    }
 }
 
 @media screen and (max-width: 768px) {
+    .logo-img {
+        width: 40px;
+        height: 30px;
+    }
+
+    .nav-bar {
+        display: none;
+    }
+
     .mobileNav {
         display: block;
     }
@@ -734,6 +758,7 @@ body {
         flex-direction: column;
         justify-content: center;
         align-items: center;
+        margin-top: 40px;
     }
 
     .left-img-heading {
@@ -743,10 +768,11 @@ body {
 
     .left-bg-image {
         background-image: url("/images/sp-left-bg.png");
-        max-width: 360px;
+        /* max-width: 360px; */
         width: 100%;
-        background-size: 100% 300px;
-        background-position: left center;
+        /* background-size: 100% 300px; */
+        /* background-position: left center; */
+        background-position: center;
     }
 
     .left-img-p {
@@ -761,6 +787,20 @@ body {
         margin-top: 30px;
     }
 
+}
+
+@media screen and (max-width : 500px) {
+
+    .bg-img-container {
+        margin-top: 0px;
+    }
+}
+
+@media screen and (max-width : 375px) {
+
+    .bg-img-container {
+        margin-top: 0px;
+    }
 }
 
 
@@ -1065,7 +1105,10 @@ h2 {
     align-items: center;
     gap: 5px;
     width: 100%;
-    margin-bottom: 5px;
+    /* margin-bottom: 5px; */
+
+    margin: 5px;
+    padding: 0px 25px;
 }
 
 .search-icon {
@@ -1151,7 +1194,9 @@ h2 {
     align-items: center;
     gap: 5px;
     width: 100%;
+    padding: 0px 18px 0px 30px;
 }
+
 
 .panel-p p {
     flex: 1;
@@ -1162,6 +1207,7 @@ h2 {
     text-align: left;
     font-size: 22px;
     box-sizing: border-box;
+    
 }
 
 .pc-icon {
