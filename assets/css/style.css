@@ -1322,15 +1322,15 @@ h2 {
 }
 
 .faq {
-  margin-bottom:30px;
+  margin-bottom: 30px;
 }
 
 .p-faq-aicon {
-  background-color: #03561E;
+  background-color: #03561e;
 }
 
 .p-faq_txt {
-  background-color: #F5F5F5;
+  background-color: #f5f5f5;
   flex: 1;
   font-size: 22px;
   max-height: 80px;
@@ -1473,7 +1473,13 @@ h2 {
     height: 40px;
   }
 
-  .question-section{
+  .question-section {
     padding-bottom: 140px;
+  }
+
+  .p-faq_txt {
+    font-size: 14px;
+    max-height: 60px;
+    padding: 20px 10px;
   }
 }
