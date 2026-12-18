@@ -21,7 +21,7 @@ acc.forEach((item) => {
 
             otherButton.setAttribute("aria-expanded", "false");
 
-            otherItem.nextElementSibling.style.display = "none";
+            otherItem.nextElementSibling.classList.remove("is-open");
 
         });
 
@@ -32,7 +32,7 @@ acc.forEach((item) => {
 
             this.setAttribute("aria-expanded", "true");
 
-            panel.style.display = "block";
+            panel.classList.add("is-open");
 
         }
 
