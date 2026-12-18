@@ -1208,7 +1208,8 @@ h2 {
 .question-section {
   background-color: #ffffff;
 
-  padding-bottom: 221px;
+  padding-bottom: 200px;
+  /* padding-bottom: 160px; */
 }
 
 .p-accord_btn {
@@ -1453,7 +1454,7 @@ h2 {
   display: none;
   z-index: 100;
   position: fixed;
-  bottom: 280px;
+  bottom: 250px;
   right: 30px;
   width: 60px;
   height: 60px;
@@ -1469,9 +1470,13 @@ h2 {
 
 @media screen and (max-width: 768px) {
   #top--btn {
-    bottom: 280px;
+    bottom: 230px;
     right: 30px;
     width: 40px;
     height: 40px;
+  }
+
+  .question-section{
+    padding-bottom: 140px;
   }
 }
