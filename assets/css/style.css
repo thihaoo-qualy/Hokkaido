@@ -1458,7 +1458,7 @@ h2 {
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background: #03561e;
+  /* background: #03561e; */
   border: none;
   text-decoration: none;
   transition: all 0.3s ease;
