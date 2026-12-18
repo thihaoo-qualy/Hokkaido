@@ -69,12 +69,18 @@ navLinks.forEach(link => {
 
 // scroll to top
 const topButton = document.getElementById("top--btn");
+const footer = document.querySelector(".hokkaido-footer");
 
 function updateTopButtonVisibility() {
     topButton.classList.toggle("is-visible", window.scrollY >= 100);
+
+    const footerTop = footer.getBoundingClientRect().top;
+    const bottomOffset = Math.max(60, window.innerHeight - footerTop + 60);
+    topButton.style.bottom = `${bottomOffset}px`;
 }
 
 window.addEventListener("scroll", updateTopButtonVisibility, { passive: true });
+window.addEventListener("resize", updateTopButtonVisibility);
 updateTopButtonVisibility();
 
 topButton.addEventListener("click", function (event) {
@@ -86,3 +92,4 @@ topButton.addEventListener("click", function (event) {
             : "smooth"
     });
 });
+

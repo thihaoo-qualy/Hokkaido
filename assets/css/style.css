@@ -1454,14 +1454,13 @@ h2 {
   display: none;
   z-index: 100;
   position: fixed;
-  bottom: 250px;
+  bottom: 60px;
   right: 30px;
   width: 60px;
   height: 60px;
   border-radius: 50%;
   border: none;
   text-decoration: none;
-  transition: all 0.3s ease;
 }
 
 #top--btn.is-visible {
@@ -1470,8 +1469,6 @@ h2 {
 
 @media screen and (max-width: 768px) {
   #top--btn {
-    bottom: 230px;
-    right: 30px;
     width: 40px;
     height: 40px;
   }
