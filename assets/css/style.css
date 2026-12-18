@@ -1222,9 +1222,19 @@ h2 {
   padding: 3px 5px;
 }
 
+.accordion-title {
+  font-size: 22px;
+}
+
 .p-faq_icon {
+  color: white;
   max-width: 80px;
-  max-height: 80px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 20px 10px;
+  background-color: #90c31e;
+  font-size: 32px;
+  text-align: center;
 }
 
 .p-faq_btn {
@@ -1238,6 +1248,7 @@ h2 {
   text-align: left;
   font-size: 15px;
   transition: 0.4s;
+  border-radius: 10px;
 
   position: relative;
 }
@@ -1309,8 +1320,31 @@ h2 {
   padding: 0px 5px 0px 5px;
 }
 
-.panel-p p {
+.faq {
+  margin-bottom:30px;
+}
+
+.p-faq-aicon {
+  background-color: #03561E;
+}
+
+.p-faq_txt {
+  background-color: #F5F5F5;
   flex: 1;
+  font-size: 22px;
+  max-height: 80px;
+  color: #444;
+  cursor: pointer;
+  padding: 30px 30px;
+  border: none;
+  text-align: left;
+  transition: 0.4s;
+  border-radius: 10px;
+  border-radius: 10px;
+}
+
+/* .panel-p p {
+  flex: 1; 
   background-color: #eee;
   color: #444;
   margin: 0;
@@ -1318,7 +1352,7 @@ h2 {
   text-align: left;
   font-size: 22px;
   box-sizing: border-box;
-}
+} */
 
 .pc-icon {
   display: block;
@@ -1341,12 +1375,18 @@ h2 {
     display: block;
   }
 
-  .p-faq_btn .icon {
-    display: none;
+  .p-faq_icon {
+    max-width: 30px;
+    width: 100%;
+    font-size: 16px;
   }
 
-  .p-faq_icon {
-    height: 60px;
+  .accordion-title {
+    font-size: 14px;
+  }
+
+  .p-faq_btn .icon {
+    display: none;
   }
 
   .p-faq_more {
@@ -1364,11 +1404,6 @@ h2 {
     min-height: 60px;
   }
 
-  .p-faq_icon {
-    width: 30px;
-    height: 100%;
-  }
-
   .p-faq_btn {
     max-height: 60px;
     padding: 20px 10px;
@@ -1378,24 +1413,20 @@ h2 {
     max-height: 80px;
   }
 
-  .panel-p p {
+  /* .panel-p p {
     padding: 30px 10px;
     font-size: 14px;
-  }
+  } */
 }
 
 /* footer section */
 
-.hakkido-footer {
+.hokkaido-footer {
   display: flex;
   justify-content: center;
   align-items: center;
   background-color: #03561e;
 }
-
-/* .hakkido-footer .l-common-container {
-  padding: 0;
-} */
 
 .copyright {
   font-size: 14px;
@@ -1439,7 +1470,6 @@ h2 {
 
 @media screen and (max-width: 768px) {
   #top--btn {
-   
     bottom: 280px;
     right: 30px;
     width: 40px;
